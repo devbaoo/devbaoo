@@ -27,7 +27,7 @@ I'm **devbaoo**, a student at FPT University, about me:
 - 🔭 I’m currently working on 🌐**Web Development**
 - 🌱 I’m currently learning **Angular and C#**
 - 👯 I’m looking to collaborate on 🌐**Web Development**
-- 🤔 I’m a **Internships** at **FPT Software**
+- 🤔 I’m a **Developer** at **FPT Software**
 - 💬 Ask me about Anything [here](https://www.facebook.com/DevBaoo.712)! I am happy to help.
 - 😄 Pronouns : **He/Him/His**
 
