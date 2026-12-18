@@ -1,33 +1,26 @@
-### Cao Khắc Bảo
+<div align="center">
 
-Developer based in Ho Chi Minh City.\
-I build small, fast tools — and the occasional thing that lights up on my desk.
+<img src="./assets/header.svg" width="100%" alt="Cao Khắc Bảo" />
 
-> *The best way to predict the future is to create it.*
+<img src="./assets/signal.svg" width="100%" alt="working on ████" />
 
-&nbsp;
+<br />
 
-**Now**
+<sub>Some things are public. Most aren't — yet.</sub><br />
+<sub><a href="https://github.com/devbaoo?tab=repositories">look around</a> if you're curious.</sub>
 
-- Rewriting bloated desktop apps in Rust — same features, a fraction of the RAM
-- Teaching AI agents new skills: CAD, video, trading
-- Dialing in 3D prints on a Creality SPARKX i7
+<br /><br />
 
-&nbsp;
+<sub><code>Rust</code> · <code>TypeScript</code> · <code>Python</code> · <code>C#</code> · <code>Go</code></sub>
 
-**Selected work**
+<br /><br />
 
-- [`trcc-warframe-rs`](https://github.com/devbaoo/trcc-warframe-rs) — tray daemon for Thermalright LCDs. ~40 MB RAM, down from 537 MB.
-- [`sparkx-preset-drop`](https://github.com/devbaoo/sparkx-preset-drop) — drag-and-drop 3MF analyzer & slicer preset studio.
-- [`antigravity-telegram-bot`](https://github.com/devbaoo/antigravity-telegram-bot) — talk to the Antigravity CLI from Telegram.
+<a href="https://devbaoo.works">devbaoo.works</a> &nbsp;·&nbsp;
+<a href="https://linkedin.com/in/devbaoo">linkedin</a> &nbsp;·&nbsp;
+<a href="mailto:devbaoo.work@gmail.com">mail</a>
 
-&nbsp;
+<br /><br />
 
-**Stack**
+<sub><i>The best way to predict the future is to create it.</i></sub>
 
-Rust · TypeScript · Python · C# · Go\
-React · Next.js · Angular · ASP.NET Core · FastAPI · Node.js
-
-&nbsp;
-
-[devbaoo.works](https://devbaoo.works) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/devbaoo) &nbsp;·&nbsp; [devbaoo.work@gmail.com](mailto:devbaoo.work@gmail.com)
+</div>

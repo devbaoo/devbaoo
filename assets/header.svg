@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="230" viewBox="0 0 800 230" role="img" aria-label="Cao Khắc Bảo">
+  <style>
+    .mono { font-family: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif; }
+    .fg   { fill: #0d0d0d; }
+    .mute { fill: #8b8b8b; }
+    .line { stroke: #0d0d0d; }
+    @media (prefers-color-scheme: dark) {
+      .fg   { fill: #ededed; }
+      .mute { fill: #6f6f6f; }
+      .line { stroke: #ededed; }
+    }
+
+    .label {
+      font-size: 12px; letter-spacing: 4px; opacity: 0;
+      animation: fade 1.2s ease-out .2s forwards;
+    }
+    .name {
+      font-size: 54px; font-weight: 600; opacity: 0;
+      animation: focus 1.6s cubic-bezier(.2,.7,.2,1) .4s forwards;
+    }
+    .rule {
+      stroke-width: 1; opacity: .35;
+      transform-box: fill-box; transform-origin: center; transform: scaleX(0);
+      animation: draw 1.4s cubic-bezier(.6,0,.2,1) 1.4s forwards;
+    }
+    .phrase {
+      font-size: 15px; opacity: 0;
+      animation: cycle 12s ease-in-out infinite;
+    }
+    .p1 { animation-delay: 2.2s; }
+    .p2 { animation-delay: 6.2s; }
+    .p3 { animation-delay: 10.2s; }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+
+    @keyframes fade  { to { opacity: 1; } }
+    @keyframes focus {
+      0%   { opacity: 0; letter-spacing: 18px; filter: blur(14px); }
+      100% { opacity: 1; letter-spacing: -1px; filter: blur(0); }
+    }
+    @keyframes draw  { to { transform: scaleX(1); } }
+    @keyframes cycle {
+      0%   { opacity: 0; filter: blur(6px); }
+      6%   { opacity: 1; filter: blur(0); }
+      28%  { opacity: 1; filter: blur(0); }
+      34%  { opacity: 0; filter: blur(6px); }
+      100% { opacity: 0; }
+    }
+    @keyframes blink { 0%, 50% { opacity: 1; } 50.01%, 100% { opacity: 0; } }
+  </style>
+
+  <text x="400" y="52" text-anchor="middle" class="mono mute label">DEVBAOO  /  HO CHI MINH CITY</text>
+  <text x="400" y="124" text-anchor="middle" class="sans fg name">Cao Khắc Bảo</text>
+  <line x1="340" y1="152" x2="460" y2="152" class="line rule"/>
+
+  <g class="mono mute">
+    <text x="400" y="192" text-anchor="middle" class="phrase p1">building quietly<tspan class="cursor">_</tspan></text>
+    <text x="400" y="192" text-anchor="middle" class="phrase p2">not ready to show yet<tspan class="cursor">_</tspan></text>
+    <text x="400" y="192" text-anchor="middle" class="phrase p3">you'll see<tspan class="cursor">_</tspan></text>
+  </g>
+</svg>
