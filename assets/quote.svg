@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="40" viewBox="0 0 800 40" role="img" aria-label="The best way to predict the future is to create it.">
+  <style>
+    text { font-family: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace; font-size: 13px; font-style: italic; }
+    .mute { fill: #8b8b8b; }
+    .bar  { fill: #0d0d0d; }
+    @media (prefers-color-scheme: dark) {
+      .mute { fill: #8b949e; }
+      .bar  { fill: #ededed; }
+    }
+    .bar { opacity: 0; animation: hide 11s steps(1) 3s infinite; }
+    @keyframes hide {
+      0%, 60%   { opacity: 0; }
+      61%       { opacity: 1; }
+      62%       { opacity: 0; }
+      63%, 75%  { opacity: 1; }
+      76%       { opacity: 0; }
+      77%       { opacity: 1; }
+      78%, 100% { opacity: 0; }
+    }
+  </style>
+  <!-- 51 chars forced to 8px each so the redaction bar lands exactly on "create" -->
+  <text x="196" y="25" textLength="408" lengthAdjust="spacingAndGlyphs" class="mute">The best way to predict the future is to create it.</text>
+  <rect x="522" y="13" width="52" height="16" rx="2" class="bar"/>
+</svg>

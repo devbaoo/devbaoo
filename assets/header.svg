@@ -11,46 +11,67 @@
       .line { stroke: #ededed; }
     }
 
-    .label {
-      font-size: 12px; letter-spacing: 4px; opacity: 0;
-      animation: fade 1.2s ease-out .2s forwards;
+    .label { font-size: 12px; letter-spacing: 4px; opacity: 0; animation: fade 1.2s ease-out .1s forwards; }
+
+    /* decrypt / scramble */
+    .name { font-size: 54px; font-weight: 600; letter-spacing: -1px; }
+    .f    { opacity: 0; animation: flash .09s linear forwards; }
+    .final { opacity: 0; animation: settle .6s ease-out 1.3s forwards; }
+    @keyframes flash  { 0%, 99% { opacity: .9; } 100% { opacity: 0; } }
+    @keyframes settle { from { opacity: .6; filter: blur(3px); } to { opacity: 1; filter: blur(0); } }
+
+    /* periodic glitch slices */
+    .gl  { opacity: 0; animation: glitch 9s steps(1) 4s infinite; }
+    .gl2 { animation-name: glitch2; }
+    @keyframes glitch {
+      0%, 93%, 97.5%, 100% { opacity: 0; transform: none; }
+      94%   { opacity: .9; transform: translate(-6px, 0); }
+      95%   { opacity: .9; transform: translate(4px, 0); }
+      96.5% { opacity: .9; transform: translate(-2px, 0); }
     }
-    .name {
-      font-size: 54px; font-weight: 600; opacity: 0;
-      animation: focus 1.6s cubic-bezier(.2,.7,.2,1) .4s forwards;
+    @keyframes glitch2 {
+      0%, 93.5%, 97%, 100% { opacity: 0; transform: none; }
+      94.5% { opacity: .9; transform: translate(7px, 0); }
+      95.5% { opacity: .9; transform: translate(-5px, 0); }
     }
-    .rule {
-      stroke-width: 1; opacity: .35;
-      transform-box: fill-box; transform-origin: center; transform: scaleX(0);
-      animation: draw 1.4s cubic-bezier(.6,0,.2,1) 1.4s forwards;
-    }
-    .phrase {
-      font-size: 15px; opacity: 0;
-      animation: cycle 12s ease-in-out infinite;
-    }
-    .p1 { animation-delay: 2.2s; }
-    .p2 { animation-delay: 6.2s; }
-    .p3 { animation-delay: 10.2s; }
+
+    .rule { stroke-width: 1; opacity: .35; transform-box: fill-box; transform-origin: center; transform: scaleX(0);
+            animation: draw 1.4s cubic-bezier(.6,0,.2,1) 1.5s forwards; }
+    .phrase { font-size: 15px; opacity: 0; animation: cycle 12s ease-in-out infinite; }
+    .p1 { animation-delay: 2.2s; } .p2 { animation-delay: 6.2s; } .p3 { animation-delay: 10.2s; }
     .cursor { animation: blink 1.1s steps(1) infinite; }
 
     @keyframes fade  { to { opacity: 1; } }
-    @keyframes focus {
-      0%   { opacity: 0; letter-spacing: 18px; filter: blur(14px); }
-      100% { opacity: 1; letter-spacing: -1px; filter: blur(0); }
-    }
     @keyframes draw  { to { transform: scaleX(1); } }
     @keyframes cycle {
-      0%   { opacity: 0; filter: blur(6px); }
-      6%   { opacity: 1; filter: blur(0); }
-      28%  { opacity: 1; filter: blur(0); }
-      34%  { opacity: 0; filter: blur(6px); }
-      100% { opacity: 0; }
+      0% { opacity: 0; filter: blur(6px); } 6% { opacity: 1; filter: blur(0); }
+      28% { opacity: 1; filter: blur(0); } 34% { opacity: 0; filter: blur(6px); } 100% { opacity: 0; }
     }
     @keyframes blink { 0%, 50% { opacity: 1; } 50.01%, 100% { opacity: 0; } }
   </style>
 
   <text x="400" y="52" text-anchor="middle" class="mono mute label">DEVBAOO  /  HO CHI MINH CITY</text>
-  <text x="400" y="124" text-anchor="middle" class="sans fg name">Cao Khắc Bảo</text>
+
+  <g class="sans fg name" text-anchor="middle">
+    <text x="400" y="124" class="f" style="animation-delay:.40s">#%&amp; @*/$ &lt;?0</text>
+    <text x="400" y="124" class="f" style="animation-delay:.49s">C$* &amp;@#% /1?</text>
+    <text x="400" y="124" class="f" style="animation-delay:.58s">Ca&amp; %#*@ ?&lt;1</text>
+    <text x="400" y="124" class="f" style="animation-delay:.67s">Cao *&amp;@# %/?</text>
+    <text x="400" y="124" class="f" style="animation-delay:.76s">Cao K#%* @&lt;0</text>
+    <text x="400" y="124" class="f" style="animation-delay:.85s">Cao Kh&amp;@ #?/</text>
+    <text x="400" y="124" class="f" style="animation-delay:.94s">Cao Khắ% *1&lt;</text>
+    <text x="400" y="124" class="f" style="animation-delay:1.03s">Cao Khắc @#?</text>
+    <text x="400" y="124" class="f" style="animation-delay:1.12s">Cao Khắc B%0</text>
+    <text x="400" y="124" class="f" style="animation-delay:1.21s">Cao Khắc Bả&amp;</text>
+    <text x="400" y="124" class="final">Cao Khắc Bảo</text>
+    <text x="400" y="124" class="gl"  clip-path="url(#s1)">Cao Khắc Bảo</text>
+    <text x="400" y="124" class="gl gl2" clip-path="url(#s2)">Cao Khắc Bảo</text>
+  </g>
+  <defs>
+    <clipPath id="s1"><rect x="0" y="90" width="800" height="9"/><rect x="0" y="112" width="800" height="5"/></clipPath>
+    <clipPath id="s2"><rect x="0" y="101" width="800" height="7"/><rect x="0" y="119" width="800" height="6"/></clipPath>
+  </defs>
+
   <line x1="340" y1="152" x2="460" y2="152" class="line rule"/>
 
   <g class="mono mute">

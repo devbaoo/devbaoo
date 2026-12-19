@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="50" viewBox="0 0 800 50" role="img" aria-label="signal">
+  <style>
+    .base  { stroke: #0d0d0d; opacity: .14; }
+    .pulse { stroke: #0d0d0d; }
+    @media (prefers-color-scheme: dark) {
+      .base  { stroke: #ededed; opacity: .16; }
+      .pulse { stroke: #ededed; }
+    }
+    path { fill: none; stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
+    .pulse { stroke-dasharray: 70 1100; animation: run 5s cubic-bezier(.45,0,.55,1) infinite; }
+    @keyframes run { from { stroke-dashoffset: 70; } to { stroke-dashoffset: -1000; } }
+  </style>
+  <path pathLength="1000" class="base"  d="M160 25 H368 L376 14 L386 38 L396 8 L406 33 L414 22 L420 25 H640"/>
+  <path pathLength="1000" class="pulse" d="M160 25 H368 L376 14 L386 38 L396 8 L406 33 L414 22 L420 25 H640"/>
+</svg>

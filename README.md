@@ -15,12 +15,16 @@
 
 <br /><br />
 
+<img src="./assets/pulse.svg" width="100%" alt="" />
+
+<br />
+
 <a href="https://devbaoo.works">devbaoo.works</a> &nbsp;·&nbsp;
 <a href="https://linkedin.com/in/devbaoo">linkedin</a> &nbsp;·&nbsp;
 <a href="mailto:devbaoo.work@gmail.com">mail</a>
 
 <br /><br />
 
-<sub><i>The best way to predict the future is to create it.</i></sub>
+<img src="./assets/quote.svg" width="100%" alt="The best way to predict the future is to create it." />
 
 </div>
